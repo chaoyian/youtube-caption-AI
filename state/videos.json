@@ -10289,6 +10289,57 @@
       "video_url": "https://www.youtube.com/watch?v=Xlj2cBFC7_s",
       "waiting_count": 1
     },
+    "YykbXSl_7A0": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-11-30T04:27:44+00:00",
+      "analyzed_hash": "86717833de169afcf926479ddbaf0473e0b8907722bfe44d6024d929754f9fe1",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "86717833de169afcf926479ddbaf0473e0b8907722bfe44d6024d929754f9fe1",
+      "last_error": null,
+      "last_fetched_at": "2026-11-30T04:25:46+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-11-30-YykbXSl_7A0.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 4,
+        "completion_tokens": 11628,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 7372
+        },
+        "points": 7372,
+        "prompt_tokens": 28483,
+        "providers": {
+          "poe": 4
+        }
+      },
+      "published_at": "2026-11-30T01:03:55+00:00",
+      "title": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "VIX",
+        "情绪",
+        "风格轮动",
+        "价值股",
+        "科技股",
+        "半导体",
+        "回撤",
+        "台股"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "YykbXSl_7A0",
+      "video_url": "https://www.youtube.com/watch?v=YykbXSl_7A0"
+    },
     "Z9pCZkTe358": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -10904,7 +10955,7 @@
       "fetch_status": "complete",
       "fetched_hash": "11488e76e0a36d0deb285947db0b8589a31c785a6c443d5d8335ab04cb3a682c",
       "last_error": null,
-      "last_fetched_at": "2026-11-23T03:54:30+00:00",
+      "last_fetched_at": "2026-11-30T04:25:39+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-16-_h0gpc8s5jM.md",
       "note_version": 2,
@@ -13058,6 +13109,57 @@
       "video_url": "https://www.youtube.com/watch?v=dFYqrIQIMvw",
       "waiting_count": 1
     },
+    "dPLkC9FRC-w": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-11-30T04:29:04+00:00",
+      "analyzed_hash": "96e375cb7557c0da152a47412cc482b5ea384fa9316dc64a432ae606da3b8659",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "96e375cb7557c0da152a47412cc482b5ea384fa9316dc64a432ae606da3b8659",
+      "last_error": null,
+      "last_fetched_at": "2026-11-30T04:27:48+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-11-29-dPLkC9FRC-w.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5450,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4090
+        },
+        "points": 4090,
+        "prompt_tokens": 21801,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-11-29T17:00:00+00:00",
+      "title": "The US Is Losing Control of the Middle East | Robert Pape",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "伊朗核项目",
+        "升级风险",
+        "空袭效果",
+        "地缘战略",
+        "军事实力",
+        "霍尔木兹",
+        "IRGC",
+        "政权韧性"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "dPLkC9FRC-w",
+      "video_url": "https://www.youtube.com/watch?v=dPLkC9FRC-w"
+    },
     "dRe9Iro_VFs": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -13670,7 +13772,7 @@
       "fetch_status": "complete",
       "fetched_hash": "075279551de112fcc6d9d33a06100d2fdcc90d9aef035c319919f9bc2cf00274",
       "last_error": null,
-      "last_fetched_at": "2026-11-23T03:54:27+00:00",
+      "last_fetched_at": "2026-11-30T04:25:35+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-09-eet_LPUY8Q0.md",
       "note_version": 2,
@@ -19155,7 +19257,7 @@
       "fetch_status": "complete",
       "fetched_hash": "d6e43db99d2e586b3a540f8d43536aa045a148bd58b5e13a1aa2154508c10a60",
       "last_error": null,
-      "last_fetched_at": "2026-11-23T03:55:29+00:00",
+      "last_fetched_at": "2026-11-30T04:25:43+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-23-wUTABzLMekc.md",
       "note_version": 1,
