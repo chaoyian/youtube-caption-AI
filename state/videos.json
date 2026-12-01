@@ -11524,6 +11524,23 @@
       "video_url": "https://www.youtube.com/watch?v=aRPmzQfTLFc",
       "waiting_count": 1
     },
+    "acf1fFhWSkQ": {
+      "alert_status": "pending",
+      "analysis_status": "pending",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 1,
+      "fetch_status": "failed",
+      "last_attempt_at": "2026-12-01T01:30:38+00:00",
+      "last_error": "TranscriptUnavailable: fetch_with_ytdlp: DownloadError: ERROR: [youtube] acf1fFhWSkQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=acf1fFhWSkQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-ar",
+      "next_retry_at": "2026-12-02T01:30:38+00:00",
+      "note_version": 0,
+      "published_at": "2026-12-01T01:05:17+00:00",
+      "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+      "video_id": "acf1fFhWSkQ",
+      "video_url": "https://www.youtube.com/watch?v=acf1fFhWSkQ"
+    },
     "adzWDkxEWMU": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -14326,6 +14343,57 @@
       "video_id": "g4Z6z8cUhBc",
       "video_url": "https://www.youtube.com/watch?v=g4Z6z8cUhBc",
       "waiting_count": 6
+    },
+    "gIs1c-a5mIs": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-01T01:31:57+00:00",
+      "analyzed_hash": "42facfe8db86397f2512e51edede784d1c3fba3c38100b275814528bcef71e1f",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "42facfe8db86397f2512e51edede784d1c3fba3c38100b275814528bcef71e1f",
+      "last_error": null,
+      "last_fetched_at": "2026-12-01T01:30:42+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-11-30-gIs1c-a5mIs.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 7760,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5531
+        },
+        "points": 5531,
+        "prompt_tokens": 27160,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-11-30T17:00:27+00:00",
+      "title": "COMEX Crashed the Gold & Silver Markets. They're Going to do it Again | Matthew Piepenburg",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "利率",
+        "贵金属",
+        "债券",
+        "黄金",
+        "流动性",
+        "风险",
+        "白银",
+        "保证金"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "gIs1c-a5mIs",
+      "video_url": "https://www.youtube.com/watch?v=gIs1c-a5mIs"
     },
     "gtxpFAVDySE": {
       "alert_status": "none",
