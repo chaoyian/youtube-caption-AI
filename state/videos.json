@@ -11525,19 +11525,54 @@
       "waiting_count": 1
     },
     "acf1fFhWSkQ": {
-      "alert_status": "disabled",
-      "analysis_status": "pending",
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-01T02:31:28+00:00",
+      "analyzed_hash": "a5ae6fcb55eafe0b456a87cd1e4f6d962fce65ea0c44f5c1c014a9b987e55843",
       "channel_id": "yutinghao-finance",
       "discord_status": "pending",
       "email_status": "pending",
-      "failure_count": 1,
-      "fetch_status": "failed",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "a5ae6fcb55eafe0b456a87cd1e4f6d962fce65ea0c44f5c1c014a9b987e55843",
       "last_attempt_at": "2026-12-01T01:30:38+00:00",
-      "last_error": "TranscriptUnavailable: fetch_with_ytdlp: DownloadError: ERROR: [youtube] acf1fFhWSkQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=acf1fFhWSkQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-ar",
-      "next_retry_at": "2026-12-02T01:30:38+00:00",
-      "note_version": 0,
+      "last_error": null,
+      "last_fetched_at": "2026-12-01T02:30:36+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-01-acf1fFhWSkQ.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5350,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3974
+        },
+        "points": 3974,
+        "prompt_tokens": 20863,
+        "providers": {
+          "poe": 2
+        }
+      },
       "published_at": "2026-12-01T01:05:17+00:00",
       "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "AI",
+        "半导体",
+        "标普500",
+        "市场广度",
+        "资金轮动",
+        "科技股",
+        "资料中心",
+        "辉达"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
       "video_id": "acf1fFhWSkQ",
       "video_url": "https://www.youtube.com/watch?v=acf1fFhWSkQ"
     },

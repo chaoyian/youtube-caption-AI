@@ -1,5 +1,6 @@
 # 主题：AI
 
+- 2026-12-01 [2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-01-acf1fFhWSkQ.md)
 - 2026-11-27 [Lyn Alden: Why the AI Bubble Is Worse Than You Think as AI Labs Crumble](../../knowledge/wtfinance-podcast/2026/2026-11-27-4e3Gd7CruCU.md)
 - 2026-11-25 [2026/11/25(三)反彈乏力 關稅帝君回來了?股市暴漲暴跌時代!牛市修正還是泡沫破裂？【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-11-25-BdGySn52EHU.md)
 - 2026-11-25 [Don't Trust This Rally: The Biggest Bubble in History Has Already Peaked | Harry Dent](../../knowledge/wtfinance-podcast/2026/2026-11-25-H87LvRwcG60.md)
