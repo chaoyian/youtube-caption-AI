@@ -1,6 +1,57 @@
 {
   "schema_version": 1,
   "videos": {
+    "-9MTSXOYiFI": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-02T18:25:32+00:00",
+      "analyzed_hash": "f0074d3c3fea390b69f27ca97eff70e6dd42b5bc9428f7dd8e2043a8d03b21b9",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "f0074d3c3fea390b69f27ca97eff70e6dd42b5bc9428f7dd8e2043a8d03b21b9",
+      "last_error": null,
+      "last_fetched_at": "2026-12-02T18:24:11+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-02--9MTSXOYiFI.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5123,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3870
+        },
+        "points": 3870,
+        "prompt_tokens": 20826,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-02T17:00:12+00:00",
+      "title": "He Predicted 2008. Now He's Warning About AI | Steve Keen",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "AI",
+        "资本开支",
+        "泡沫",
+        "竞争格局",
+        "周期",
+        "数据中心",
+        "现金流",
+        "折旧"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "-9MTSXOYiFI",
+      "video_url": "https://www.youtube.com/watch?v=-9MTSXOYiFI"
+    },
     "0eG-2zcDOeo": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -3314,7 +3365,7 @@
       "fetch_status": "complete",
       "fetched_hash": "55878a1cb1d4430ccbbaf3df2a0f18599e8600355cdda3b05627e9469601f310",
       "last_error": null,
-      "last_fetched_at": "2026-11-25T05:36:09+00:00",
+      "last_fetched_at": "2026-12-02T18:24:07+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-25-BdGySn52EHU.md",
       "note_version": 1,
@@ -3446,7 +3497,7 @@
       "fetch_status": "complete",
       "fetched_hash": "8cb5286146e226ad36a2323e31ed262221c39921bb83b14e726f454da9fd8f85",
       "last_error": null,
-      "last_fetched_at": "2026-11-25T05:36:05+00:00",
+      "last_fetched_at": "2026-12-02T18:24:03+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-18-Bku5I3LcgSY.md",
       "note_version": 1,
@@ -5268,7 +5319,7 @@
       "fetch_status": "complete",
       "fetched_hash": "be3cc22e8adf8d7a79d60c57acfea6c34ea1f6104639069e1e2043abf6378612",
       "last_error": null,
-      "last_fetched_at": "2026-11-25T05:36:01+00:00",
+      "last_fetched_at": "2026-12-02T18:24:00+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-11-FjcRUxUZ290.md",
       "note_version": 2,
