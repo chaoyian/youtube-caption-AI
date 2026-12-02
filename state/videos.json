@@ -5709,6 +5709,57 @@
       "video_url": "https://www.youtube.com/watch?v=FtPa8H718To",
       "waiting_count": 2
     },
+    "H41ltS9C5_0": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-02T01:31:41+00:00",
+      "analyzed_hash": "acf39927d0b82dec2ab8e755dc563ae6e2b920248a93d1bd240d35ed6f9aa607",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "acf39927d0b82dec2ab8e755dc563ae6e2b920248a93d1bd240d35ed6f9aa607",
+      "last_error": null,
+      "last_fetched_at": "2026-12-02T01:30:42+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-02-H41ltS9C5_0.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5497,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5613
+        },
+        "points": 5613,
+        "prompt_tokens": 41836,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-02T01:06:25+00:00",
+      "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "巴菲特",
+        "伯克希尔",
+        "投资方法",
+        "历史表现",
+        "收益率",
+        "苹果",
+        "Alphabet",
+        "巴菲特指标"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "H41ltS9C5_0",
+      "video_url": "https://www.youtube.com/watch?v=H41ltS9C5_0"
+    },
     "H87LvRwcG60": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -18725,6 +18776,57 @@
       "transcript_source": "apify",
       "video_id": "uFsnInHE3JU",
       "video_url": "https://www.youtube.com/watch?v=uFsnInHE3JU"
+    },
+    "uh2hCKlMgo0": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-02T01:32:42+00:00",
+      "analyzed_hash": "ca0aff93dbdd6d2463e0f2359be26b97cd854b158a0e6305a7d7fbb40e56c3e0",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "ca0aff93dbdd6d2463e0f2359be26b97cd854b158a0e6305a7d7fbb40e56c3e0",
+      "last_error": null,
+      "last_fetched_at": "2026-12-02T01:31:45+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-01-uh2hCKlMgo0.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5231,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3816
+        },
+        "points": 3816,
+        "prompt_tokens": 19469,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-01T17:00:15+00:00",
+      "title": "The Middle East Shift: Saudi Arabia to Collapse as Iran Takes Control | Larry C. Johnson",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "能源",
+        "大宗商品",
+        "航运",
+        "原油",
+        "炼化",
+        "供应链",
+        "中东",
+        "数据中心"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "uh2hCKlMgo0",
+      "video_url": "https://www.youtube.com/watch?v=uh2hCKlMgo0"
     },
     "uo6c3YNtEY8": {
       "alert_status": "none",
