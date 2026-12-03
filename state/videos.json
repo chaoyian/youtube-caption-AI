@@ -112,7 +112,7 @@
         }
       },
       "published_at": "2026-12-02T17:00:12+00:00",
-      "title": "He Predicted 2008. Now He's Warning About AI | Steve Keen",
+      "title": "The Truth About The AI Bubble: It’s Worse Than You Think | Steve Keen",
       "topics": [
         "财经",
         "投资",
@@ -7583,6 +7583,57 @@
       "video_id": "O0JBTLUGnQ0",
       "video_url": "https://www.youtube.com/watch?v=O0JBTLUGnQ0",
       "waiting_count": 1
+    },
+    "OAMCHF-82e8": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-03T01:32:12+00:00",
+      "analyzed_hash": "543de5347dd339fc35a6227cabf483f1c9947eeeeed4c3aeffd0dbfd6c6e9b13",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "543de5347dd339fc35a6227cabf483f1c9947eeeeed4c3aeffd0dbfd6c6e9b13",
+      "last_error": null,
+      "last_fetched_at": "2026-12-03T01:30:43+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-03-OAMCHF-82e8.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8339,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 7404
+        },
+        "points": 7404,
+        "prompt_tokens": 48655,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-03T01:07:33+00:00",
+      "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "波动率",
+        "历史统计",
+        "标普500",
+        "费半",
+        "技术面",
+        "SPY",
+        "成交量",
+        "均线"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "OAMCHF-82e8",
+      "video_url": "https://www.youtube.com/watch?v=OAMCHF-82e8"
     },
     "ODGD_qHlkPM": {
       "alert_status": "none",
