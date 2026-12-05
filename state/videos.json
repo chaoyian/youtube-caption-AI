@@ -16818,6 +16818,57 @@
       "video_id": "m94sPc4s1AA",
       "video_url": "https://www.youtube.com/watch?v=m94sPc4s1AA"
     },
+    "mb4R5hpDvIU": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-05T04:39:08+00:00",
+      "analyzed_hash": "0095840c31c7f6a9d8ed576e61b903312559f8cc65ff7703084f181fb720e3f5",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "0095840c31c7f6a9d8ed576e61b903312559f8cc65ff7703084f181fb720e3f5",
+      "last_error": null,
+      "last_fetched_at": "2026-12-05T04:38:10+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-04-mb4R5hpDvIU.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 4725,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3412
+        },
+        "points": 3412,
+        "prompt_tokens": 17119,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-04T17:00:04+00:00",
+      "title": "\"The Ukraine Frontline Isn't Where You Should Be Watching\" | Pyotr Kurzin",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "俄乌战争",
+        "能源",
+        "地缘风险",
+        "中美关系",
+        "冷战类比",
+        "地缘政治",
+        "危机沟通",
+        "安全"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "mb4R5hpDvIU",
+      "video_url": "https://www.youtube.com/watch?v=mb4R5hpDvIU"
+    },
     "mhVVuuWUhCw": {
       "alert_status": "none",
       "analysis_status": "complete",
