@@ -10951,6 +10951,57 @@
       "video_url": "https://www.youtube.com/watch?v=Xlj2cBFC7_s",
       "waiting_count": 1
     },
+    "Y366RSW7TzY": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-06T04:11:51+00:00",
+      "analyzed_hash": "6aec7f21356a685b913b26cd789cbf152a0a3788beba48005e2f80b8f0c359ab",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "6aec7f21356a685b913b26cd789cbf152a0a3788beba48005e2f80b8f0c359ab",
+      "last_error": null,
+      "last_fetched_at": "2026-12-06T04:10:51+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-05-Y366RSW7TzY.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5602,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4302
+        },
+        "points": 4302,
+        "prompt_tokens": 23716,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-05T17:00:26+00:00",
+      "title": "\"The Worst Crash Since the 1930s Is Coming\" | Henrik Zeberg",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "美股",
+        "利率",
+        "时序",
+        "欧洲股市",
+        "全球联动",
+        "风险偏好",
+        "纳斯达克",
+        "调整"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "Y366RSW7TzY",
+      "video_url": "https://www.youtube.com/watch?v=Y366RSW7TzY"
+    },
     "YykbXSl_7A0": {
       "alert_status": "none",
       "analysis_status": "complete",
