@@ -8461,6 +8461,57 @@
       "video_id": "QBbZgj-a_is",
       "video_url": "https://www.youtube.com/watch?v=QBbZgj-a_is"
     },
+    "QKbaAihYQMQ": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-07T04:27:17+00:00",
+      "analyzed_hash": "c2abcdb9965e8d9a3a556092a34c6107eea09bd8e5d0e1a225b464fdb172e591",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "c2abcdb9965e8d9a3a556092a34c6107eea09bd8e5d0e1a225b464fdb172e591",
+      "last_error": null,
+      "last_fetched_at": "2026-12-07T04:26:22+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-07-QKbaAihYQMQ.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5677,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4392
+        },
+        "points": 4392,
+        "prompt_tokens": 24467,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-07T01:06:59+00:00",
+      "title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "流动性",
+        "AI资本开支",
+        "辉达",
+        "财报",
+        "公司治理",
+        "半导体",
+        "ETF资金流",
+        "科技轮动"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "QKbaAihYQMQ",
+      "video_url": "https://www.youtube.com/watch?v=QKbaAihYQMQ"
+    },
     "R15MWKzLJpE": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -11083,6 +11134,57 @@
       "video_id": "Y366RSW7TzY",
       "video_url": "https://www.youtube.com/watch?v=Y366RSW7TzY"
     },
+    "YsQmDXqKEUE": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-07T04:28:17+00:00",
+      "analyzed_hash": "7ee380869c283e1b1e180049996c8bc754aed9d9a2eacc1a5d3217d4bf5386cf",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "7ee380869c283e1b1e180049996c8bc754aed9d9a2eacc1a5d3217d4bf5386cf",
+      "last_error": null,
+      "last_fetched_at": "2026-12-07T04:27:21+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-06-YsQmDXqKEUE.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 4600,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3416
+        },
+        "points": 3416,
+        "prompt_tokens": 17923,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-06T17:00:02+00:00",
+      "title": "Russia's Economy Is Absolutely Crumbling Right Now | Paul Warburg",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "通胀",
+        "财政",
+        "民生",
+        "战时经济",
+        "增长",
+        "劳动力",
+        "军工",
+        "企业"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "YsQmDXqKEUE",
+      "video_url": "https://www.youtube.com/watch?v=YsQmDXqKEUE"
+    },
     "YykbXSl_7A0": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -11176,7 +11278,7 @@
       "fetch_status": "complete",
       "fetched_hash": "86717833de169afcf926479ddbaf0473e0b8907722bfe44d6024d929754f9fe1",
       "last_error": null,
-      "last_fetched_at": "2026-11-30T04:25:46+00:00",
+      "last_fetched_at": "2026-12-07T04:26:18+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-30-YykbXSl_7A0.md",
       "note_version": 1,
@@ -11830,7 +11932,7 @@
       "fetch_status": "complete",
       "fetched_hash": "11488e76e0a36d0deb285947db0b8589a31c785a6c443d5d8335ab04cb3a682c",
       "last_error": null,
-      "last_fetched_at": "2026-11-30T04:25:39+00:00",
+      "last_fetched_at": "2026-12-07T04:26:11+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-16-_h0gpc8s5jM.md",
       "note_version": 2,
@@ -20742,7 +20844,7 @@
       "fetch_status": "complete",
       "fetched_hash": "d6e43db99d2e586b3a540f8d43536aa045a148bd58b5e13a1aa2154508c10a60",
       "last_error": null,
-      "last_fetched_at": "2026-11-30T04:25:43+00:00",
+      "last_fetched_at": "2026-12-07T04:26:15+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-23-wUTABzLMekc.md",
       "note_version": 1,
