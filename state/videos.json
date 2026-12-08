@@ -3487,6 +3487,57 @@
       "video_url": "https://www.youtube.com/watch?v=BTBH4-RZZXg",
       "waiting_count": 1
     },
+    "B_COl3RwBUw": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-08T08:31:03+00:00",
+      "analyzed_hash": "a0299e748bf6657ac1311e6429cd4b08efa6db783fb01af3352e2d69a98ffc22",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "a0299e748bf6657ac1311e6429cd4b08efa6db783fb01af3352e2d69a98ffc22",
+      "last_error": null,
+      "last_fetched_at": "2026-12-08T08:29:28+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-07-B_COl3RwBUw.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 9382,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 6159
+        },
+        "points": 6159,
+        "prompt_tokens": 25796,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-07T17:00:29+00:00",
+      "title": "The AI Trade Is Over (Jensen Huang Is Part of the Problem) | David Woo",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "AI交易",
+        "纳斯达克",
+        "原油",
+        "英伟达",
+        "中国",
+        "芯片出口",
+        "特朗普政府",
+        "政治风险"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "B_COl3RwBUw",
+      "video_url": "https://www.youtube.com/watch?v=B_COl3RwBUw"
+    },
     "BdGySn52EHU": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -4536,6 +4587,57 @@
       "transcript_source": "apify",
       "video_id": "DBbDrACd1W8",
       "video_url": "https://www.youtube.com/watch?v=DBbDrACd1W8"
+    },
+    "DQK3vMy1OMo": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-08T08:29:24+00:00",
+      "analyzed_hash": "338b2524f2efb16a6c3ff8572f9b76846c68ae2d6de82d5442ad2b5e18fbaa50",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "338b2524f2efb16a6c3ff8572f9b76846c68ae2d6de82d5442ad2b5e18fbaa50",
+      "last_error": null,
+      "last_fetched_at": "2026-12-08T08:27:59+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-08-DQK3vMy1OMo.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8882,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5974
+        },
+        "points": 5974,
+        "prompt_tokens": 26339,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-08T01:10:39+00:00",
+      "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "半导体",
+        "技术面",
+        "辉达",
+        "资金流",
+        "量化",
+        "台股",
+        "政策",
+        "公股"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "DQK3vMy1OMo",
+      "video_url": "https://www.youtube.com/watch?v=DQK3vMy1OMo"
     },
     "DaExTV6TtNA": {
       "alert_status": "none",
@@ -12676,7 +12778,7 @@
       "fetched_hash": "a5ae6fcb55eafe0b456a87cd1e4f6d962fce65ea0c44f5c1c014a9b987e55843",
       "last_attempt_at": "2026-12-01T01:30:38+00:00",
       "last_error": null,
-      "last_fetched_at": "2026-12-01T02:30:36+00:00",
+      "last_fetched_at": "2026-12-08T08:27:55+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-01-acf1fFhWSkQ.md",
       "note_version": 1,
