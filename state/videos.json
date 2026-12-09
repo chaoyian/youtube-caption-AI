@@ -1454,6 +1454,41 @@
       "video_id": "4pEEU2qtNtM",
       "video_url": "https://www.youtube.com/watch?v=4pEEU2qtNtM"
     },
+    "4vQhP_oeenc": {
+      "alert_status": "pending",
+      "analysis_status": "failed",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 1,
+      "fetch_status": "complete",
+      "fetched_hash": "460a9b29902fa92dbfeeb4cc2f0790364ee1d3ccdde841bd44b8e8f51612f38d",
+      "last_attempt_at": "2026-12-09T07:53:59+00:00",
+      "last_error": "RuntimeError: Poe output remained invalid after three repair attempts: Expecting ',' delimiter: line 177 column 6 (char 6043)",
+      "last_fetched_at": "2026-12-09T07:52:04+00:00",
+      "next_retry_at": "2026-12-10T07:53:59+00:00",
+      "note_version": 0,
+      "poe_usage": {
+        "calls": 4,
+        "completion_tokens": 12800,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 8124
+        },
+        "points": 8124,
+        "prompt_tokens": 31489,
+        "providers": {
+          "poe": 4
+        }
+      },
+      "published_at": "2026-12-08T17:00:09+00:00",
+      "title": "COMEX is Fighting For its Life: Why Have they Hiked Margins? Andy Schectman",
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "4vQhP_oeenc",
+      "video_url": "https://www.youtube.com/watch?v=4vQhP_oeenc"
+    },
     "5-_uQCSPHkM": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -3976,7 +4011,7 @@
       "fetch_status": "complete",
       "fetched_hash": "9ffb492b57857aa285fd390203b12b2a5b4c9c3ff9c43bad06cd3e120df80def",
       "last_error": null,
-      "last_fetched_at": "2026-12-01T12:01:02+00:00",
+      "last_fetched_at": "2026-12-09T07:49:38+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-24-BoizSUJ-z-s.md",
       "note_version": 1,
@@ -6242,8 +6277,8 @@
     "H41ltS9C5_0": {
       "alert_status": "none",
       "analysis_status": "complete",
-      "analyzed_at": "2026-12-02T01:31:41+00:00",
-      "analyzed_hash": "acf39927d0b82dec2ab8e755dc563ae6e2b920248a93d1bd240d35ed6f9aa607",
+      "analyzed_at": "2026-12-09T07:51:00+00:00",
+      "analyzed_hash": "af89ea9109a51363f1c215378179b8362284c366f3f35d23e8d210c392938c90",
       "channel_id": "yutinghao-finance",
       "discord_status": "disabled",
       "email_deliveries": {
@@ -6330,23 +6365,23 @@
       "email_status": "sent",
       "failure_count": 0,
       "fetch_status": "complete",
-      "fetched_hash": "acf39927d0b82dec2ab8e755dc563ae6e2b920248a93d1bd240d35ed6f9aa607",
+      "fetched_hash": "af89ea9109a51363f1c215378179b8362284c366f3f35d23e8d210c392938c90",
       "last_error": null,
-      "last_fetched_at": "2026-12-02T01:30:42+00:00",
+      "last_fetched_at": "2026-12-09T07:49:41+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-02-H41ltS9C5_0.md",
-      "note_version": 1,
+      "note_version": 2,
       "poe_usage": {
-        "calls": 2,
-        "completion_tokens": 5497,
+        "calls": 3,
+        "completion_tokens": 8563,
         "limit": 10000,
         "models": {
-          "GPT-5.4": 5613
+          "GPT-5.4": 5789
         },
-        "points": 5613,
-        "prompt_tokens": 41836,
+        "points": 5789,
+        "prompt_tokens": 25790,
         "providers": {
-          "poe": 2
+          "poe": 3
         }
       },
       "published_at": "2026-12-02T01:06:25+00:00",
@@ -6356,14 +6391,14 @@
         "台湾",
         "美股",
         "宏观",
-        "巴菲特",
-        "伯克希尔",
-        "投资方法",
-        "历史表现",
-        "收益率",
-        "苹果",
-        "Alphabet",
-        "巴菲特指标"
+        "美股估值",
+        "巴菲特指标",
+        "全球资金流",
+        "估值框架",
+        "AI龙头",
+        "企业获利",
+        "波克夏",
+        "持仓变化"
       ],
       "transcript_generated": false,
       "transcript_language": "zh",
@@ -14517,6 +14552,57 @@
       "video_url": "https://www.youtube.com/watch?v=cOTLqoaHBxE",
       "waiting_count": 1
     },
+    "d6vS6KW4sWc": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-09T07:52:01+00:00",
+      "analyzed_hash": "20b5b895f7a09c67bdabfa62923ead92992680912070175e0ea92ab387e586fe",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "20b5b895f7a09c67bdabfa62923ead92992680912070175e0ea92ab387e586fe",
+      "last_error": null,
+      "last_fetched_at": "2026-12-09T07:51:04+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-09-d6vS6KW4sWc.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5603,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4155
+        },
+        "points": 4155,
+        "prompt_tokens": 21757,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-09T01:05:50+00:00",
+      "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "市场广度",
+        "风险情绪",
+        "辉达",
+        "半导体",
+        "权值股",
+        "出口管制",
+        "AI伺服器",
+        "台厂"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "d6vS6KW4sWc",
+      "video_url": "https://www.youtube.com/watch?v=d6vS6KW4sWc"
+    },
     "dFYqrIQIMvw": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -22160,7 +22246,7 @@
       "fetched_hash": "8304f12fed3c89668b35b505f8d5013cbfae475af66b56a90af0a075fae902b6",
       "last_attempt_at": "2026-11-17T01:30:44+00:00",
       "last_error": null,
-      "last_fetched_at": "2026-12-01T12:00:58+00:00",
+      "last_fetched_at": "2026-12-09T07:49:35+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-17-zl_0SAhU3YU.md",
       "note_version": 1,
