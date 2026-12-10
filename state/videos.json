@@ -1455,34 +1455,51 @@
       "video_url": "https://www.youtube.com/watch?v=4pEEU2qtNtM"
     },
     "4vQhP_oeenc": {
-      "alert_status": "disabled",
-      "analysis_status": "failed",
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-10T11:31:20+00:00",
+      "analyzed_hash": "460a9b29902fa92dbfeeb4cc2f0790364ee1d3ccdde841bd44b8e8f51612f38d",
       "channel_id": "wtfinance-podcast",
       "discord_status": "pending",
       "email_status": "pending",
-      "failure_count": 1,
+      "failure_count": 0,
       "fetch_status": "complete",
       "fetched_hash": "460a9b29902fa92dbfeeb4cc2f0790364ee1d3ccdde841bd44b8e8f51612f38d",
       "last_attempt_at": "2026-12-09T07:53:59+00:00",
-      "last_error": "RuntimeError: Poe output remained invalid after three repair attempts: Expecting ',' delimiter: line 177 column 6 (char 6043)",
-      "last_fetched_at": "2026-12-09T07:52:04+00:00",
-      "next_retry_at": "2026-12-10T07:53:59+00:00",
-      "note_version": 0,
+      "last_error": null,
+      "last_fetched_at": "2026-12-10T11:29:58+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-08-4vQhP_oeenc.md",
+      "note_version": 1,
       "poe_usage": {
-        "calls": 4,
-        "completion_tokens": 12800,
+        "calls": 3,
+        "completion_tokens": 8321,
         "limit": 10000,
         "models": {
-          "GPT-5.4": 8124
+          "GPT-5.4": 5901
         },
-        "points": 8124,
-        "prompt_tokens": 31489,
+        "points": 5901,
+        "prompt_tokens": 28711,
         "providers": {
-          "poe": 4
+          "poe": 3
         }
       },
       "published_at": "2026-12-08T17:00:09+00:00",
       "title": "COMEX is Fighting For its Life: Why Have they Hiked Margins? Andy Schectman",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "COMEX",
+        "实物交割",
+        "黄金白银",
+        "CME保证金",
+        "白银",
+        "空头挤压",
+        "保证金",
+        "杠杆"
+      ],
       "transcript_generated": false,
       "transcript_language": "en",
       "transcript_source": "supadata",
@@ -2093,6 +2110,57 @@
       "video_id": "5_poweJsVBA",
       "video_url": "https://www.youtube.com/watch?v=5_poweJsVBA",
       "waiting_count": 2
+    },
+    "5dzsqSb3o1M": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-10T11:29:54+00:00",
+      "analyzed_hash": "fbae49291942a3746ced56ace120d291f25a09f896a713a858d2029af0206b1f",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "fbae49291942a3746ced56ace120d291f25a09f896a713a858d2029af0206b1f",
+      "last_error": null,
+      "last_fetched_at": "2026-12-10T11:28:29+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-10-5dzsqSb3o1M.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8695,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5912
+        },
+        "points": 5912,
+        "prompt_tokens": 26624,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-10T01:07:11+00:00",
+      "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "联准会",
+        "点阵图",
+        "升息",
+        "通膨",
+        "PCE",
+        "核心服务",
+        "流动性",
+        "AI"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "5dzsqSb3o1M",
+      "video_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M"
     },
     "5m__pK6bRXc": {
       "alert_status": "none",
@@ -3747,7 +3815,7 @@
       "fetch_status": "complete",
       "fetched_hash": "55878a1cb1d4430ccbbaf3df2a0f18599e8600355cdda3b05627e9469601f310",
       "last_error": null,
-      "last_fetched_at": "2026-12-02T18:24:07+00:00",
+      "last_fetched_at": "2026-12-10T11:27:07+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-25-BdGySn52EHU.md",
       "note_version": 1,
@@ -3879,7 +3947,7 @@
       "fetch_status": "complete",
       "fetched_hash": "8cb5286146e226ad36a2323e31ed262221c39921bb83b14e726f454da9fd8f85",
       "last_error": null,
-      "last_fetched_at": "2026-12-02T18:24:03+00:00",
+      "last_fetched_at": "2026-12-10T11:27:02+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-18-Bku5I3LcgSY.md",
       "note_version": 1,
@@ -8020,8 +8088,8 @@
     "OAMCHF-82e8": {
       "alert_status": "none",
       "analysis_status": "complete",
-      "analyzed_at": "2026-12-03T01:32:12+00:00",
-      "analyzed_hash": "543de5347dd339fc35a6227cabf483f1c9947eeeeed4c3aeffd0dbfd6c6e9b13",
+      "analyzed_at": "2026-12-10T11:28:25+00:00",
+      "analyzed_hash": "5665af82af459b9c1a038d0d3149b4f52532ff76959a09d22e56346355c54b8f",
       "channel_id": "yutinghao-finance",
       "discord_status": "disabled",
       "email_deliveries": {
@@ -8108,21 +8176,21 @@
       "email_status": "sent",
       "failure_count": 0,
       "fetch_status": "complete",
-      "fetched_hash": "543de5347dd339fc35a6227cabf483f1c9947eeeeed4c3aeffd0dbfd6c6e9b13",
+      "fetched_hash": "5665af82af459b9c1a038d0d3149b4f52532ff76959a09d22e56346355c54b8f",
       "last_error": null,
-      "last_fetched_at": "2026-12-03T01:30:43+00:00",
+      "last_fetched_at": "2026-12-10T11:27:11+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-03-OAMCHF-82e8.md",
-      "note_version": 1,
+      "note_version": 2,
       "poe_usage": {
         "calls": 3,
-        "completion_tokens": 8339,
+        "completion_tokens": 7866,
         "limit": 10000,
         "models": {
-          "GPT-5.4": 7404
+          "GPT-5.4": 5487
         },
-        "points": 7404,
-        "prompt_tokens": 48655,
+        "points": 5487,
+        "prompt_tokens": 25939,
         "providers": {
           "poe": 3
         }
@@ -8134,14 +8202,14 @@
         "台湾",
         "美股",
         "宏观",
-        "波动率",
-        "历史统计",
+        "情绪指标",
+        "统计",
         "标普500",
         "费半",
-        "技术面",
-        "SPY",
-        "成交量",
-        "均线"
+        "科技股",
+        "避险基金",
+        "流动性",
+        "AI"
       ],
       "transcript_generated": false,
       "transcript_language": "zh",
@@ -18432,6 +18500,57 @@
       "transcript_source": "apify",
       "video_id": "nniTzekRB5A",
       "video_url": "https://www.youtube.com/watch?v=nniTzekRB5A"
+    },
+    "oHJBP3SoOO4": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-10T11:32:19+00:00",
+      "analyzed_hash": "84ec06d41d2d968ff0db4faff9e719fbb7e7a987890e40b414e45dcd8e15a168",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "84ec06d41d2d968ff0db4faff9e719fbb7e7a987890e40b414e45dcd8e15a168",
+      "last_error": null,
+      "last_fetched_at": "2026-12-10T11:31:24+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-09-oHJBP3SoOO4.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 4923,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 3647
+        },
+        "points": 3647,
+        "prompt_tokens": 19067,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-09T17:00:28+00:00",
+      "title": "The Smart Money Is Quietly Leaving AI | Edward Dowd",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "AI",
+        "泡沫",
+        "半导体",
+        "技术面",
+        "资本开支",
+        "信用",
+        "电力",
+        "英伟达"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "oHJBP3SoOO4",
+      "video_url": "https://www.youtube.com/watch?v=oHJBP3SoOO4"
     },
     "oLPxNHRAPEI": {
       "alert_status": "none",
