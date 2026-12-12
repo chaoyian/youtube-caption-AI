@@ -6973,6 +6973,57 @@
       "video_url": "https://www.youtube.com/watch?v=IHB6xZANLDc",
       "waiting_count": 1
     },
+    "IuMDhPeilbA": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-12T12:25:41+00:00",
+      "analyzed_hash": "182c8588b565963d00172afd7cd471a3646a2c34ce26cced7d27dca2405c59e8",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "182c8588b565963d00172afd7cd471a3646a2c34ce26cced7d27dca2405c59e8",
+      "last_error": null,
+      "last_fetched_at": "2026-12-12T12:24:46+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-11-IuMDhPeilbA.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5017,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4062
+        },
+        "points": 4062,
+        "prompt_tokens": 24031,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-11T19:00:30+00:00",
+      "title": "The Next QE Will Trigger a Dollar Panic | Frank Giustra",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "美债",
+        "QE",
+        "利率",
+        "财政赤字",
+        "私人债务",
+        "偿债压力",
+        "AI",
+        "杠杆"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "IuMDhPeilbA",
+      "video_url": "https://www.youtube.com/watch?v=IuMDhPeilbA"
+    },
     "JiP3avKjocg": {
       "alert_status": "none",
       "analysis_status": "complete",

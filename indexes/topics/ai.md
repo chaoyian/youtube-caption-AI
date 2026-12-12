@@ -1,5 +1,6 @@
 # 主题：AI
 
+- 2026-12-11 [The Next QE Will Trigger a Dollar Panic | Frank Giustra](../../knowledge/wtfinance-podcast/2026/2026-12-11-IuMDhPeilbA.md)
 - 2026-12-10 [2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-10-5dzsqSb3o1M.md)
 - 2026-12-09 [The Smart Money Is Quietly Leaving AI | Edward Dowd](../../knowledge/wtfinance-podcast/2026/2026-12-09-oHJBP3SoOO4.md)
 - 2026-12-03 [2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-03-OAMCHF-82e8.md)
