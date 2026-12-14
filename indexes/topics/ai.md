@@ -1,5 +1,7 @@
 # 主题：AI
 
+- 2026-12-14 [2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-14-V1OowMl34Yg.md)
+- 2026-12-13 [The Big Money Just Turned Bearish | Larry McDonald](../../knowledge/wtfinance-podcast/2026/2026-12-13-vnR-VfwbNnw.md)
 - 2026-12-11 [The Next QE Will Trigger a Dollar Panic | Frank Giustra](../../knowledge/wtfinance-podcast/2026/2026-12-11-IuMDhPeilbA.md)
 - 2026-12-10 [2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-10-5dzsqSb3o1M.md)
 - 2026-12-09 [The Smart Money Is Quietly Leaving AI | Edward Dowd](../../knowledge/wtfinance-podcast/2026/2026-12-09-oHJBP3SoOO4.md)
