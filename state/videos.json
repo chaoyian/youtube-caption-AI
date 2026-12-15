@@ -8151,6 +8151,57 @@
       "video_id": "NdrJTQ9LcJo",
       "video_url": "https://www.youtube.com/watch?v=NdrJTQ9LcJo"
     },
+    "NmRcYL420rI": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-15T19:46:02+00:00",
+      "analyzed_hash": "0169908ba3fbc32d287f4efdd87d994757982d35468861df88f46236af8d2843",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "0169908ba3fbc32d287f4efdd87d994757982d35468861df88f46236af8d2843",
+      "last_error": null,
+      "last_fetched_at": "2026-12-15T19:44:03+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-15-NmRcYL420rI.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8512,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5662
+        },
+        "points": 5662,
+        "prompt_tokens": 24382,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-15T17:00:05+00:00",
+      "title": "Nvidia Is the Next Enron | George Noble",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "AI",
+        "估值",
+        "回报率",
+        "美股",
+        "市场结构",
+        "英伟达",
+        "利润率",
+        "会计"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "NmRcYL420rI",
+      "video_url": "https://www.youtube.com/watch?v=NmRcYL420rI"
+    },
     "NspN81zjSzw": {
       "alert_status": "none",
       "analysis_status": "complete",
