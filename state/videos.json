@@ -2192,6 +2192,57 @@
       "video_url": "https://www.youtube.com/watch?v=5_poweJsVBA",
       "waiting_count": 2
     },
+    "5buf2yZ8TKM": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-16T10:17:39+00:00",
+      "analyzed_hash": "79e40dc53d4586937f54875072f644e6459f1923b9a4c8a62f85f3e2b8693aff",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "79e40dc53d4586937f54875072f644e6459f1923b9a4c8a62f85f3e2b8693aff",
+      "last_error": null,
+      "last_fetched_at": "2026-12-16T10:16:01+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-16-5buf2yZ8TKM.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5271,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4125
+        },
+        "points": 4125,
+        "prompt_tokens": 23354,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-16T01:08:56+00:00",
+      "title": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "辉达",
+        "半导体",
+        "技术面",
+        "流动性",
+        "AI投资",
+        "IPO",
+        "PPI",
+        "联准会"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "5buf2yZ8TKM",
+      "video_url": "https://www.youtube.com/watch?v=5buf2yZ8TKM"
+    },
     "5dzsqSb3o1M": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -4241,7 +4292,7 @@
       "fetch_status": "complete",
       "fetched_hash": "9ffb492b57857aa285fd390203b12b2a5b4c9c3ff9c43bad06cd3e120df80def",
       "last_error": null,
-      "last_fetched_at": "2026-12-09T07:49:38+00:00",
+      "last_fetched_at": "2026-12-16T10:15:50+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-24-BoizSUJ-z-s.md",
       "note_version": 1,
@@ -6597,7 +6648,7 @@
       "fetch_status": "complete",
       "fetched_hash": "af89ea9109a51363f1c215378179b8362284c366f3f35d23e8d210c392938c90",
       "last_error": null,
-      "last_fetched_at": "2026-12-09T07:49:41+00:00",
+      "last_fetched_at": "2026-12-16T10:15:54+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-02-H41ltS9C5_0.md",
       "note_version": 2,
@@ -8262,7 +8313,7 @@
         }
       },
       "published_at": "2026-12-15T17:00:05+00:00",
-      "title": "Nvidia Is the Next Enron | George Noble",
+      "title": "The Largest Bubble in History is About to Crash the Economy | George Noble",
       "topics": [
         "财经",
         "投资",
@@ -15535,7 +15586,7 @@
       "fetch_status": "complete",
       "fetched_hash": "20b5b895f7a09c67bdabfa62923ead92992680912070175e0ea92ab387e586fe",
       "last_error": null,
-      "last_fetched_at": "2026-12-09T07:51:04+00:00",
+      "last_fetched_at": "2026-12-16T10:15:57+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-09-d6vS6KW4sWc.md",
       "note_version": 1,
