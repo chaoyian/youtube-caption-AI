@@ -7237,6 +7237,57 @@
       "video_id": "IuMDhPeilbA",
       "video_url": "https://www.youtube.com/watch?v=IuMDhPeilbA"
     },
+    "JWEHM95FM3o": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-17T03:29:56+00:00",
+      "analyzed_hash": "5226475ac98ca022bd1fe2f7a4883b835fb1fa9f3408a515ceac4523770e64cc",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "5226475ac98ca022bd1fe2f7a4883b835fb1fa9f3408a515ceac4523770e64cc",
+      "last_error": null,
+      "last_fetched_at": "2026-12-17T03:28:27+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-16-JWEHM95FM3o.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8646,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5552
+        },
+        "points": 5552,
+        "prompt_tokens": 22114,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-16T17:00:13+00:00",
+      "title": "The FED is About to Lose Control of the Bond Market | Steve Hanke",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "AI投资",
+        "美国经济",
+        "资本开支",
+        "GDP占比",
+        "历史比较",
+        "金融危机",
+        "信用周期",
+        "估值"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "JWEHM95FM3o",
+      "video_url": "https://www.youtube.com/watch?v=JWEHM95FM3o"
+    },
     "JiP3avKjocg": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -17625,6 +17676,41 @@
       "transcript_source": "apify",
       "video_id": "hVoE3sV-1FM",
       "video_url": "https://www.youtube.com/watch?v=hVoE3sV-1FM"
+    },
+    "j4sU9ruzsSY": {
+      "alert_status": "pending",
+      "analysis_status": "failed",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 1,
+      "fetch_status": "complete",
+      "fetched_hash": "a536fef2b24abc430085e203350e884fe46988056387605640dfe95def544dfa",
+      "last_attempt_at": "2026-12-17T03:28:22+00:00",
+      "last_error": "RuntimeError: Poe output remained invalid after three repair attempts: 34 validation errors for ResearchNote\nmacro_context.0.timestamp\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='[331]-[345]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing\nmacro_context.1.timestamp\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='[365]-[405]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing\nmacro_context.2.timestamp\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='[496]-[559]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing\ncore_theses.0.timestamp\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='[41]-[60]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing\ncore_theses.1.timestamp\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='[90",
+      "last_fetched_at": "2026-12-17T03:26:26+00:00",
+      "next_retry_at": "2026-12-18T03:28:22+00:00",
+      "note_version": 0,
+      "poe_usage": {
+        "calls": 4,
+        "completion_tokens": 12421,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 7753
+        },
+        "points": 7753,
+        "prompt_tokens": 28819,
+        "providers": {
+          "poe": 4
+        }
+      },
+      "published_at": "2026-12-17T01:08:45+00:00",
+      "title": "2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】",
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "j4sU9ruzsSY",
+      "video_url": "https://www.youtube.com/watch?v=j4sU9ruzsSY"
     },
     "jIVKcWsMBi4": {
       "alert_status": "none",
