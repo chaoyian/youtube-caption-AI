@@ -8172,6 +8172,57 @@
       "video_id": "Msyc3TiN5t4",
       "video_url": "https://www.youtube.com/watch?v=Msyc3TiN5t4"
     },
+    "N0zY24iw2i4": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-21T02:32:05+00:00",
+      "analyzed_hash": "aa4c0956868aa71af6a25079d6d2cbd038654052a6e9a075ebf5a63f6e86da6c",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "aa4c0956868aa71af6a25079d6d2cbd038654052a6e9a075ebf5a63f6e86da6c",
+      "last_error": null,
+      "last_fetched_at": "2026-12-21T02:30:04+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-20-N0zY24iw2i4.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 4,
+        "completion_tokens": 12115,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 7462
+        },
+        "points": 7462,
+        "prompt_tokens": 26772,
+        "providers": {
+          "poe": 4
+        }
+      },
+      "published_at": "2026-12-20T17:00:31+00:00",
+      "title": "Paraguay Was \"A Trial Run\" for the Next Crisis | Simon Dixon",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "巴拉圭",
+        "稳定币",
+        "货币实验",
+        "AI",
+        "美债收益率",
+        "衰退",
+        "网络安全",
+        "监管"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "N0zY24iw2i4",
+      "video_url": "https://www.youtube.com/watch?v=N0zY24iw2i4"
+    },
     "NRAlcsPHuoA": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -11881,6 +11932,57 @@
       "transcript_source": "supadata",
       "video_id": "WScGZDz5Kno",
       "video_url": "https://www.youtube.com/watch?v=WScGZDz5Kno"
+    },
+    "WckxJjzKXDI": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-21T02:30:00+00:00",
+      "analyzed_hash": "278c2366af613807a92c34cd8f16a7e28a7739f7bc57f8c7a85bc351333b972e",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "278c2366af613807a92c34cd8f16a7e28a7739f7bc57f8c7a85bc351333b972e",
+      "last_error": null,
+      "last_fetched_at": "2026-12-21T02:28:35+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-21-WckxJjzKXDI.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8793,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5906
+        },
+        "points": 5906,
+        "prompt_tokens": 25953,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-21T01:08:03+00:00",
+      "title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "年底行情",
+        "流动性",
+        "台美股",
+        "避险基金",
+        "美债",
+        "去杠杆",
+        "科技股",
+        "AI资本支出"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "WckxJjzKXDI",
+      "video_url": "https://www.youtube.com/watch?v=WckxJjzKXDI"
     },
     "Wrou7O0wOX0": {
       "alert_status": "none",

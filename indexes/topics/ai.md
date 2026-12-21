@@ -1,5 +1,6 @@
 # 主题：AI
 
+- 2026-12-20 [Paraguay Was "A Trial Run" for the Next Crisis | Simon Dixon](../../knowledge/wtfinance-podcast/2026/2026-12-20-N0zY24iw2i4.md)
 - 2026-12-15 [The Largest Bubble in History is About to Crash the Economy | George Noble](../../knowledge/wtfinance-podcast/2026/2026-12-15-NmRcYL420rI.md)
 - 2026-12-14 [2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-14-V1OowMl34Yg.md)
 - 2026-12-13 [The Big Money Just Turned Bearish | Larry McDonald](../../knowledge/wtfinance-podcast/2026/2026-12-13-vnR-VfwbNnw.md)
