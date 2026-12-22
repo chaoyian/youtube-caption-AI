@@ -3332,6 +3332,57 @@
       "video_id": "7eu_tEs4rjo",
       "video_url": "https://www.youtube.com/watch?v=7eu_tEs4rjo"
     },
+    "7pOE1K8wobI": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-22T04:07:26+00:00",
+      "analyzed_hash": "cee6bcc23125af01b1bf3a89f1af6496636cdda3ce68bf7cce4824a0925b18b4",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "cee6bcc23125af01b1bf3a89f1af6496636cdda3ce68bf7cce4824a0925b18b4",
+      "last_error": null,
+      "last_fetched_at": "2026-12-22T04:06:11+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/wtfinance-podcast/2026/2026-12-21-7pOE1K8wobI.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 5237,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4032
+        },
+        "points": 4032,
+        "prompt_tokens": 22323,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-21T17:00:35+00:00",
+      "title": "Why the Next Crash Is Being Engineered | Francis Hunt",
+      "topics": [
+        "财经",
+        "投资",
+        "宏观",
+        "英文",
+        "信用",
+        "AI",
+        "实体经济",
+        "流动性",
+        "美债",
+        "利率",
+        "财政",
+        "金融机构"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "7pOE1K8wobI",
+      "video_url": "https://www.youtube.com/watch?v=7pOE1K8wobI"
+    },
     "9VqNpjPGmbM": {
       "alert_status": "disabled",
       "analysis_status": "failed",
@@ -9875,7 +9926,7 @@
       "fetch_status": "complete",
       "fetched_hash": "c2abcdb9965e8d9a3a556092a34c6107eea09bd8e5d0e1a225b464fdb172e591",
       "last_error": null,
-      "last_fetched_at": "2026-12-14T10:56:08+00:00",
+      "last_fetched_at": "2026-12-22T04:04:19+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-07-QKbaAihYQMQ.md",
       "note_version": 1,
@@ -11577,7 +11628,7 @@
       "fetch_status": "complete",
       "fetched_hash": "0e75ebeff320a4256f3053707c99752140dacc38a2a08f97b3b8a4fad68c6e5e",
       "last_error": null,
-      "last_fetched_at": "2026-12-14T10:56:11+00:00",
+      "last_fetched_at": "2026-12-22T04:04:22+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-14-V1OowMl34Yg.md",
       "note_version": 1,
@@ -13157,7 +13208,7 @@
       "fetch_status": "complete",
       "fetched_hash": "86717833de169afcf926479ddbaf0473e0b8907722bfe44d6024d929754f9fe1",
       "last_error": null,
-      "last_fetched_at": "2026-12-14T10:56:04+00:00",
+      "last_fetched_at": "2026-12-22T04:04:15+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-30-YykbXSl_7A0.md",
       "note_version": 1,
@@ -22877,7 +22928,7 @@
       "fetch_status": "complete",
       "fetched_hash": "7ad11f6955bda486d070789ccb5dcf06782871b847cafb457435a89924a3bdb8",
       "last_error": null,
-      "last_fetched_at": "2026-12-14T10:57:42+00:00",
+      "last_fetched_at": "2026-12-22T04:06:08+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/wtfinance-podcast/2026/2026-12-13-vnR-VfwbNnw.md",
       "note_version": 1,
@@ -24441,6 +24492,57 @@
       "transcript_source": "apify",
       "video_id": "zLR53skJSMo",
       "video_url": "https://www.youtube.com/watch?v=zLR53skJSMo"
+    },
+    "zU3G5qpZE2k": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-22T04:06:05+00:00",
+      "analyzed_hash": "7e033c376d05d1cfcb04693c89950525b4122252f2fe1db0f1bf8b0e685fd8d7",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "7e033c376d05d1cfcb04693c89950525b4122252f2fe1db0f1bf8b0e685fd8d7",
+      "last_error": null,
+      "last_fetched_at": "2026-12-22T04:04:25+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-22-zU3G5qpZE2k.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8325,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5597
+        },
+        "points": 5597,
+        "prompt_tokens": 24648,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-22T01:06:00+00:00",
+      "title": "2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "AI",
+        "流动性",
+        "估值",
+        "辉达",
+        "半导体",
+        "散户",
+        "ETF",
+        "市场结构"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "zU3G5qpZE2k",
+      "video_url": "https://www.youtube.com/watch?v=zU3G5qpZE2k"
     },
     "zfU6oHbS8s8": {
       "alert_status": "none",

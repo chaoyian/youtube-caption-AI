@@ -1,5 +1,7 @@
 # 主题：AI
 
+- 2026-12-22 [2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-22-zU3G5qpZE2k.md)
+- 2026-12-21 [Why the Next Crash Is Being Engineered | Francis Hunt](../../knowledge/wtfinance-podcast/2026/2026-12-21-7pOE1K8wobI.md)
 - 2026-12-20 [Paraguay Was "A Trial Run" for the Next Crisis | Simon Dixon](../../knowledge/wtfinance-podcast/2026/2026-12-20-N0zY24iw2i4.md)
 - 2026-12-15 [The Largest Bubble in History is About to Crash the Economy | George Noble](../../knowledge/wtfinance-podcast/2026/2026-12-15-NmRcYL420rI.md)
 - 2026-12-14 [2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-14-V1OowMl34Yg.md)
