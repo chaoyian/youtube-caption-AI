@@ -5423,7 +5423,7 @@
       "fetch_status": "complete",
       "fetched_hash": "338b2524f2efb16a6c3ff8572f9b76846c68ae2d6de82d5442ad2b5e18fbaa50",
       "last_error": null,
-      "last_fetched_at": "2026-12-15T16:56:36+00:00",
+      "last_fetched_at": "2026-12-23T03:31:14+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-08-DQK3vMy1OMo.md",
       "note_version": 1,
@@ -6242,6 +6242,41 @@
       "transcript_source": "apify",
       "video_id": "FG3pyecKLvg",
       "video_url": "https://www.youtube.com/watch?v=FG3pyecKLvg"
+    },
+    "FLLTWCIw7Xc": {
+      "alert_status": "pending",
+      "analysis_status": "failed",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 1,
+      "fetch_status": "complete",
+      "fetched_hash": "321609a95e583bb24a4e67bca7fefe654206f12e011a72219e8c748b30f997d6",
+      "last_attempt_at": "2026-12-23T03:38:20+00:00",
+      "last_error": "RuntimeError: Poe output remained invalid after three repair attempts: Expecting ',' delimiter: line 182 column 6 (char 6008)",
+      "last_fetched_at": "2026-12-23T03:35:47+00:00",
+      "next_retry_at": "2026-12-24T03:38:20+00:00",
+      "note_version": 0,
+      "poe_usage": {
+        "calls": 4,
+        "completion_tokens": 12800,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 7639
+        },
+        "points": 7639,
+        "prompt_tokens": 25036,
+        "providers": {
+          "poe": 4
+        }
+      },
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "title": "The Wars Will Escalate in 2027 | Alastair Crooke",
+      "transcript_generated": false,
+      "transcript_language": "en",
+      "transcript_source": "supadata",
+      "video_id": "FLLTWCIw7Xc",
+      "video_url": "https://www.youtube.com/watch?v=FLLTWCIw7Xc"
     },
     "FUEajAPAfL0": {
       "alert_status": "none",
@@ -8904,7 +8939,7 @@
       "fetch_status": "complete",
       "fetched_hash": "0169908ba3fbc32d287f4efdd87d994757982d35468861df88f46236af8d2843",
       "last_error": null,
-      "last_fetched_at": "2026-12-15T19:44:03+00:00",
+      "last_fetched_at": "2026-12-23T03:35:42+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/wtfinance-podcast/2026/2026-12-15-NmRcYL420rI.md",
       "note_version": 1,
@@ -14525,7 +14560,7 @@
       "fetched_hash": "a5ae6fcb55eafe0b456a87cd1e4f6d962fce65ea0c44f5c1c014a9b987e55843",
       "last_attempt_at": "2026-12-01T01:30:38+00:00",
       "last_error": null,
-      "last_fetched_at": "2026-12-15T16:56:32+00:00",
+      "last_fetched_at": "2026-12-23T03:31:09+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-01-acf1fFhWSkQ.md",
       "note_version": 1,
@@ -14917,7 +14952,7 @@
       "fetch_status": "complete",
       "fetched_hash": "852cc18ad2110a0dfed5fc9e912cb5ce9fea5d16412b35fcd0d017a03e115f38",
       "last_error": null,
-      "last_fetched_at": "2026-12-15T16:58:35+00:00",
+      "last_fetched_at": "2026-12-23T03:35:38+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/wtfinance-podcast/2026/2026-12-14-b-kkYUYkEQs.md",
       "note_version": 1,
@@ -23180,6 +23215,57 @@
       "video_id": "voqhElEsw2s",
       "video_url": "https://www.youtube.com/watch?v=voqhElEsw2s"
     },
+    "vuKev1H6jSA": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-23T03:35:34+00:00",
+      "analyzed_hash": "33fccfcdcceb90ec7cf06c7e0b1b42cd0809f272f11cacb7f3646d76ef1b4580",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "33fccfcdcceb90ec7cf06c7e0b1b42cd0809f272f11cacb7f3646d76ef1b4580",
+      "last_error": null,
+      "last_fetched_at": "2026-12-23T03:31:22+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-23-vuKev1H6jSA.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 2,
+        "completion_tokens": 4899,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 4015
+        },
+        "points": 4015,
+        "prompt_tokens": 24103,
+        "providers": {
+          "poe": 2
+        }
+      },
+      "published_at": "2026-12-23T01:10:00+00:00",
+      "title": "2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "出口管制",
+        "半导体",
+        "台湾供应链",
+        "法遵",
+        "AI服务器",
+        "AI",
+        "资本支出",
+        "台湾经济"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "vuKev1H6jSA",
+      "video_url": "https://www.youtube.com/watch?v=vuKev1H6jSA"
+    },
     "vxCO-f4F3BA": {
       "alert_status": "none",
       "analysis_status": "complete",
@@ -23914,7 +24000,7 @@
       "fetch_status": "complete",
       "fetched_hash": "6ca4b5f2a218f14f38d644981f9ef74fb2002f0f8a4a822b1f41d8a3f757adb6",
       "last_error": null,
-      "last_fetched_at": "2026-12-15T16:56:40+00:00",
+      "last_fetched_at": "2026-12-23T03:31:18+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-15-xNHkuiZvJys.md",
       "note_version": 1,
