@@ -2285,7 +2285,7 @@
       "fetch_status": "complete",
       "fetched_hash": "79e40dc53d4586937f54875072f644e6459f1923b9a4c8a62f85f3e2b8693aff",
       "last_error": null,
-      "last_fetched_at": "2026-12-16T10:16:01+00:00",
+      "last_fetched_at": "2026-12-24T03:36:02+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-16-5buf2yZ8TKM.md",
       "note_version": 1,
@@ -7028,7 +7028,7 @@
       "fetch_status": "complete",
       "fetched_hash": "af89ea9109a51363f1c215378179b8362284c366f3f35d23e8d210c392938c90",
       "last_error": null,
-      "last_fetched_at": "2026-12-16T10:15:54+00:00",
+      "last_fetched_at": "2026-12-24T03:35:55+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-02-H41ltS9C5_0.md",
       "note_version": 2,
@@ -7538,7 +7538,7 @@
     },
     "JWEHM95FM3o": {
       "alert_status": "none",
-      "analysis_status": "complete",
+      "analysis_status": "pending",
       "analyzed_at": "2026-12-17T03:29:56+00:00",
       "analyzed_hash": "5226475ac98ca022bd1fe2f7a4883b835fb1fa9f3408a515ceac4523770e64cc",
       "channel_id": "wtfinance-podcast",
@@ -7626,11 +7626,12 @@
       "email_sent_at": "2026-12-17T03:30:27+00:00",
       "email_status": "sent",
       "failure_count": 0,
-      "fetch_status": "complete",
+      "fetch_status": "waiting",
       "fetched_hash": "5226475ac98ca022bd1fe2f7a4883b835fb1fa9f3408a515ceac4523770e64cc",
-      "last_error": null,
+      "last_attempt_at": "2026-12-24T03:37:50+00:00",
+      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] JWEHM95FM3o: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=JWEHM95FM3o! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-17T03:28:27+00:00",
-      "next_retry_at": null,
+      "next_retry_at": "2026-12-24T04:37:50+00:00",
       "note_path": "knowledge/wtfinance-podcast/2026/2026-12-16-JWEHM95FM3o.md",
       "note_version": 1,
       "poe_usage": {
@@ -7666,7 +7667,8 @@
       "transcript_language": "en",
       "transcript_source": "supadata",
       "video_id": "JWEHM95FM3o",
-      "video_url": "https://www.youtube.com/watch?v=JWEHM95FM3o"
+      "video_url": "https://www.youtube.com/watch?v=JWEHM95FM3o",
+      "waiting_count": 1
     },
     "JiP3avKjocg": {
       "alert_status": "none",
@@ -9546,6 +9548,57 @@
       "video_id": "OJ5vxmwQrE0",
       "video_url": "https://www.youtube.com/watch?v=OJ5vxmwQrE0",
       "waiting_count": 2
+    },
+    "PCE88SNb_r8": {
+      "alert_status": "none",
+      "analysis_status": "complete",
+      "analyzed_at": "2026-12-24T03:37:47+00:00",
+      "analyzed_hash": "15c769b4975e055eb031eb41e77cab3f0c77d3fa4d95fe725f29b1431f6e3edf",
+      "channel_id": "yutinghao-finance",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "complete",
+      "fetched_hash": "15c769b4975e055eb031eb41e77cab3f0c77d3fa4d95fe725f29b1431f6e3edf",
+      "last_error": null,
+      "last_fetched_at": "2026-12-24T03:36:05+00:00",
+      "next_retry_at": null,
+      "note_path": "knowledge/yutinghao-finance/2026/2026-12-24-PCE88SNb_r8.md",
+      "note_version": 1,
+      "poe_usage": {
+        "calls": 3,
+        "completion_tokens": 8688,
+        "limit": 10000,
+        "models": {
+          "GPT-5.4": 5848
+        },
+        "points": 5848,
+        "prompt_tokens": 25822,
+        "providers": {
+          "poe": 3
+        }
+      },
+      "published_at": "2026-12-24T01:08:09+00:00",
+      "title": "2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
+      "topics": [
+        "财经",
+        "台湾",
+        "美股",
+        "宏观",
+        "美中关系",
+        "晶片管制",
+        "稀土",
+        "台股",
+        "月线",
+        "那斯达克",
+        "技术面",
+        "ETF"
+      ],
+      "transcript_generated": false,
+      "transcript_language": "zh",
+      "transcript_source": "supadata",
+      "video_id": "PCE88SNb_r8",
+      "video_url": "https://www.youtube.com/watch?v=PCE88SNb_r8"
     },
     "Q4THm8kBXSI": {
       "alert_status": "none",
@@ -16362,7 +16415,7 @@
       "fetch_status": "complete",
       "fetched_hash": "20b5b895f7a09c67bdabfa62923ead92992680912070175e0ea92ab387e586fe",
       "last_error": null,
-      "last_fetched_at": "2026-12-16T10:15:57+00:00",
+      "last_fetched_at": "2026-12-24T03:35:58+00:00",
       "next_retry_at": null,
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-09-d6vS6KW4sWc.md",
       "note_version": 1,
@@ -24514,6 +24567,24 @@
       "transcript_source": "apify",
       "video_id": "yTSWpctP12E",
       "video_url": "https://www.youtube.com/watch?v=yTSWpctP12E"
+    },
+    "ythylC-1fj0": {
+      "alert_status": "none",
+      "analysis_status": "pending",
+      "channel_id": "wtfinance-podcast",
+      "discord_status": "pending",
+      "email_status": "pending",
+      "failure_count": 0,
+      "fetch_status": "waiting",
+      "last_attempt_at": "2026-12-24T03:37:51+00:00",
+      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] ythylC-1fj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ythylC-1fj0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
+      "next_retry_at": "2026-12-24T04:37:51+00:00",
+      "note_version": 0,
+      "published_at": "2026-12-23T17:00:14+00:00",
+      "title": "\"We're Minutes to Midnight\" | Stanislav Krapivnik",
+      "video_id": "ythylC-1fj0",
+      "video_url": "https://www.youtube.com/watch?v=ythylC-1fj0",
+      "waiting_count": 1
     },
     "z3pq4kLE5Sw": {
       "alert_status": "none",
