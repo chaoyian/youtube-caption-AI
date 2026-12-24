@@ -6244,18 +6244,18 @@
       "video_url": "https://www.youtube.com/watch?v=FG3pyecKLvg"
     },
     "FLLTWCIw7Xc": {
-      "alert_status": "disabled",
-      "analysis_status": "failed",
+      "alert_status": "none",
+      "analysis_status": "pending",
       "channel_id": "wtfinance-podcast",
       "discord_status": "pending",
       "email_status": "pending",
       "failure_count": 1,
-      "fetch_status": "complete",
+      "fetch_status": "waiting",
       "fetched_hash": "321609a95e583bb24a4e67bca7fefe654206f12e011a72219e8c748b30f997d6",
-      "last_attempt_at": "2026-12-23T03:38:20+00:00",
-      "last_error": "RuntimeError: Poe output remained invalid after three repair attempts: Expecting ',' delimiter: line 182 column 6 (char 6008)",
+      "last_attempt_at": "2026-12-24T06:32:54+00:00",
+      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] FLLTWCIw7Xc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=FLLTWCIw7Xc! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem! | fetch_with_apify: HTTPError:",
       "last_fetched_at": "2026-12-23T03:35:47+00:00",
-      "next_retry_at": "2026-12-24T03:38:20+00:00",
+      "next_retry_at": "2026-12-24T07:32:54+00:00",
       "note_version": 0,
       "poe_usage": {
         "calls": 4,
@@ -6276,7 +6276,8 @@
       "transcript_language": "en",
       "transcript_source": "supadata",
       "video_id": "FLLTWCIw7Xc",
-      "video_url": "https://www.youtube.com/watch?v=FLLTWCIw7Xc"
+      "video_url": "https://www.youtube.com/watch?v=FLLTWCIw7Xc",
+      "waiting_count": 1
     },
     "FUEajAPAfL0": {
       "alert_status": "none",
@@ -7628,10 +7629,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "5226475ac98ca022bd1fe2f7a4883b835fb1fa9f3408a515ceac4523770e64cc",
-      "last_attempt_at": "2026-12-24T03:37:50+00:00",
-      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] JWEHM95FM3o: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=JWEHM95FM3o! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
+      "last_attempt_at": "2026-12-24T06:32:38+00:00",
+      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] JWEHM95FM3o: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=JWEHM95FM3o! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem! | fetch_with_apify: HTTPError:",
       "last_fetched_at": "2026-12-17T03:28:27+00:00",
-      "next_retry_at": "2026-12-24T04:37:50+00:00",
+      "next_retry_at": "2026-12-24T07:32:38+00:00",
       "note_path": "knowledge/wtfinance-podcast/2026/2026-12-16-JWEHM95FM3o.md",
       "note_version": 1,
       "poe_usage": {
@@ -7668,7 +7669,7 @@
       "transcript_source": "supadata",
       "video_id": "JWEHM95FM3o",
       "video_url": "https://www.youtube.com/watch?v=JWEHM95FM3o",
-      "waiting_count": 1
+      "waiting_count": 2
     },
     "JiP3avKjocg": {
       "alert_status": "none",
@@ -24657,15 +24658,15 @@
       "email_status": "pending",
       "failure_count": 0,
       "fetch_status": "waiting",
-      "last_attempt_at": "2026-12-24T03:37:51+00:00",
-      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] ythylC-1fj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ythylC-1fj0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
-      "next_retry_at": "2026-12-24T04:37:51+00:00",
+      "last_attempt_at": "2026-12-24T06:33:10+00:00",
+      "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] ythylC-1fj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ythylC-1fj0! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem! | fetch_with_apify: HTTPError:",
+      "next_retry_at": "2026-12-24T07:33:10+00:00",
       "note_version": 0,
       "published_at": "2026-12-23T17:00:14+00:00",
       "title": "\"We're Minutes to Midnight\" | Stanislav Krapivnik",
       "video_id": "ythylC-1fj0",
       "video_url": "https://www.youtube.com/watch?v=ythylC-1fj0",
-      "waiting_count": 1
+      "waiting_count": 2
     },
     "z3pq4kLE5Sw": {
       "alert_status": "none",
