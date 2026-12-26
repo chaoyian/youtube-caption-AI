@@ -2416,10 +2416,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "fbae49291942a3746ced56ace120d291f25a09f896a713a858d2029af0206b1f",
-      "last_attempt_at": "2026-12-26T03:15:49+00:00",
+      "last_attempt_at": "2026-12-26T06:24:49+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] 5dzsqSb3o1M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=5dzsqSb3o1M! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-18T02:36:56+00:00",
-      "next_retry_at": "2026-12-26T04:15:49+00:00",
+      "next_retry_at": "2026-12-26T07:24:49+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-10-5dzsqSb3o1M.md",
       "note_version": 1,
       "poe_usage": {
@@ -2456,7 +2456,7 @@
       "transcript_source": "supadata",
       "video_id": "5dzsqSb3o1M",
       "video_url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
-      "waiting_count": 3
+      "waiting_count": 4
     },
     "5m__pK6bRXc": {
       "alert_status": "none",
@@ -3070,10 +3070,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "639aa38aa73a435b828702e055d472926c012f12a3b718f6e320a71d232536c3",
-      "last_attempt_at": "2026-12-26T03:15:47+00:00",
+      "last_attempt_at": "2026-12-26T06:24:47+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] 7FXOUkCMzDQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7FXOUkCMzDQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-19T02:30:22+00:00",
-      "next_retry_at": "2026-12-26T04:15:47+00:00",
+      "next_retry_at": "2026-12-26T07:24:47+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-04-7FXOUkCMzDQ.md",
       "note_version": 1,
       "poe_usage": {
@@ -3110,7 +3110,7 @@
       "transcript_source": "supadata",
       "video_id": "7FXOUkCMzDQ",
       "video_url": "https://www.youtube.com/watch?v=7FXOUkCMzDQ",
-      "waiting_count": 2
+      "waiting_count": 3
     },
     "7RUZWygQDvE": {
       "alert_status": "none",
@@ -3474,15 +3474,15 @@
       "email_status": "pending",
       "failure_count": 0,
       "fetch_status": "waiting",
-      "last_attempt_at": "2026-12-26T03:16:04+00:00",
+      "last_attempt_at": "2026-12-26T06:25:03+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] 9VJE_knhHgE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=9VJE_knhHgE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
-      "next_retry_at": "2026-12-26T04:16:04+00:00",
+      "next_retry_at": "2026-12-26T07:25:03+00:00",
       "note_version": 0,
       "published_at": "2026-12-25T17:00:19+00:00",
       "title": "What Wall Street Gets Wrong About 2027 | Liz Ann Sonders",
       "video_id": "9VJE_knhHgE",
       "video_url": "https://www.youtube.com/watch?v=9VJE_knhHgE",
-      "waiting_count": 1
+      "waiting_count": 2
     },
     "9VqNpjPGmbM": {
       "alert_status": "disabled",
@@ -4968,15 +4968,15 @@
       "email_status": "pending",
       "failure_count": 0,
       "fetch_status": "waiting",
-      "last_attempt_at": "2026-12-26T03:16:02+00:00",
+      "last_attempt_at": "2026-12-26T06:25:01+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] CyjvsQxSJ6w: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=CyjvsQxSJ6w! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
-      "next_retry_at": "2026-12-26T04:16:02+00:00",
+      "next_retry_at": "2026-12-26T07:25:01+00:00",
       "note_version": 0,
       "published_at": "2026-12-24T17:00:04+00:00",
       "title": "The Most Crowded Trade Going Into 2027 | Jason Shapiro",
       "video_id": "CyjvsQxSJ6w",
       "video_url": "https://www.youtube.com/watch?v=CyjvsQxSJ6w",
-      "waiting_count": 3
+      "waiting_count": 4
     },
     "CzfczJVW3rg": {
       "alert_status": "none",
@@ -6290,10 +6290,10 @@
       "failure_count": 1,
       "fetch_status": "waiting",
       "fetched_hash": "321609a95e583bb24a4e67bca7fefe654206f12e011a72219e8c748b30f997d6",
-      "last_attempt_at": "2026-12-26T03:15:58+00:00",
+      "last_attempt_at": "2026-12-26T06:24:57+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] FLLTWCIw7Xc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=FLLTWCIw7Xc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-23T03:35:47+00:00",
-      "next_retry_at": "2026-12-26T04:15:58+00:00",
+      "next_retry_at": "2026-12-26T07:24:57+00:00",
       "note_version": 0,
       "poe_usage": {
         "calls": 4,
@@ -6315,7 +6315,7 @@
       "transcript_source": "supadata",
       "video_id": "FLLTWCIw7Xc",
       "video_url": "https://www.youtube.com/watch?v=FLLTWCIw7Xc",
-      "waiting_count": 4
+      "waiting_count": 5
     },
     "FUEajAPAfL0": {
       "alert_status": "none",
@@ -9339,10 +9339,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "5665af82af459b9c1a038d0d3149b4f52532ff76959a09d22e56346355c54b8f",
-      "last_attempt_at": "2026-12-26T03:15:45+00:00",
+      "last_attempt_at": "2026-12-26T06:24:45+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] OAMCHF-82e8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=OAMCHF-82e8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-18T02:36:51+00:00",
-      "next_retry_at": "2026-12-26T04:15:45+00:00",
+      "next_retry_at": "2026-12-26T07:24:45+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-03-OAMCHF-82e8.md",
       "note_version": 2,
       "poe_usage": {
@@ -9379,7 +9379,7 @@
       "transcript_source": "supadata",
       "video_id": "OAMCHF-82e8",
       "video_url": "https://www.youtube.com/watch?v=OAMCHF-82e8",
-      "waiting_count": 3
+      "waiting_count": 4
     },
     "ODGD_qHlkPM": {
       "alert_status": "none",
@@ -12840,10 +12840,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "5aaf0f2395564edbfe7484deaa6e36265baa8510dfa4e027664195ccee748c72",
-      "last_attempt_at": "2026-12-26T03:15:51+00:00",
+      "last_attempt_at": "2026-12-26T06:24:51+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] XAWo65j5tYk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=XAWo65j5tYk! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-19T02:30:43+00:00",
-      "next_retry_at": "2026-12-26T04:15:51+00:00",
+      "next_retry_at": "2026-12-26T07:24:51+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-11-XAWo65j5tYk.md",
       "note_version": 1,
       "poe_usage": {
@@ -12880,7 +12880,7 @@
       "transcript_source": "supadata",
       "video_id": "XAWo65j5tYk",
       "video_url": "https://www.youtube.com/watch?v=XAWo65j5tYk",
-      "waiting_count": 1
+      "waiting_count": 2
     },
     "XY31kO-V0Q4": {
       "alert_status": "none",
@@ -18590,10 +18590,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "a536fef2b24abc430085e203350e884fe46988056387605640dfe95def544dfa",
-      "last_attempt_at": "2026-12-26T03:15:53+00:00",
+      "last_attempt_at": "2026-12-26T06:24:53+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] j4sU9ruzsSY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=j4sU9ruzsSY! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-18T05:43:16+00:00",
-      "next_retry_at": "2026-12-26T04:15:53+00:00",
+      "next_retry_at": "2026-12-26T07:24:53+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-17-j4sU9ruzsSY.md",
       "note_version": 1,
       "poe_usage": {
@@ -18630,7 +18630,7 @@
       "transcript_source": "supadata",
       "video_id": "j4sU9ruzsSY",
       "video_url": "https://www.youtube.com/watch?v=j4sU9ruzsSY",
-      "waiting_count": 2
+      "waiting_count": 3
     },
     "jIVKcWsMBi4": {
       "alert_status": "none",
@@ -21415,10 +21415,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "65f82de57d5b108a915ff6ee358d1fe5d64d4596bbcb6cc06c2a616cf1fb9fc2",
-      "last_attempt_at": "2026-12-26T03:15:43+00:00",
+      "last_attempt_at": "2026-12-26T06:24:43+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] s2maZNnHEvg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=s2maZNnHEvg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-19T02:30:03+00:00",
-      "next_retry_at": "2026-12-26T04:15:43+00:00",
+      "next_retry_at": "2026-12-26T07:24:43+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-11-27-s2maZNnHEvg.md",
       "note_version": 1,
       "poe_usage": {
@@ -21455,7 +21455,7 @@
       "transcript_source": "supadata",
       "video_id": "s2maZNnHEvg",
       "video_url": "https://www.youtube.com/watch?v=s2maZNnHEvg",
-      "waiting_count": 1
+      "waiting_count": 2
     },
     "sHnrkgDMHqE": {
       "alert_status": "none",
@@ -24524,10 +24524,10 @@
       "failure_count": 0,
       "fetch_status": "waiting",
       "fetched_hash": "28862b558edcc57ac57c3aa34a134c54b7802c500ec04047ca9357d67293dd24",
-      "last_attempt_at": "2026-12-26T03:15:55+00:00",
+      "last_attempt_at": "2026-12-26T06:24:55+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] xtm25IvPd9E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=xtm25IvPd9E! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
       "last_fetched_at": "2026-12-18T02:36:59+00:00",
-      "next_retry_at": "2026-12-26T04:15:55+00:00",
+      "next_retry_at": "2026-12-26T07:24:55+00:00",
       "note_path": "knowledge/yutinghao-finance/2026/2026-12-18-xtm25IvPd9E.md",
       "note_version": 1,
       "poe_usage": {
@@ -24564,7 +24564,7 @@
       "transcript_source": "supadata",
       "video_id": "xtm25IvPd9E",
       "video_url": "https://www.youtube.com/watch?v=xtm25IvPd9E",
-      "waiting_count": 3
+      "waiting_count": 4
     },
     "yTSWpctP12E": {
       "alert_status": "none",
@@ -24705,15 +24705,15 @@
       "email_status": "pending",
       "failure_count": 0,
       "fetch_status": "waiting",
-      "last_attempt_at": "2026-12-26T03:16:00+00:00",
+      "last_attempt_at": "2026-12-26T06:24:59+00:00",
       "last_error": "TranscriptPending: fetch_with_ytdlp: DownloadError: ERROR: [youtube] ythylC-1fj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | fetch_with_transcript_api: RequestBlocked: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ythylC-1fj0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around",
-      "next_retry_at": "2026-12-26T04:16:00+00:00",
+      "next_retry_at": "2026-12-26T07:24:59+00:00",
       "note_version": 0,
       "published_at": "2026-12-23T17:00:14+00:00",
       "title": "\"We're Minutes to Midnight\" | Stanislav Krapivnik",
       "video_id": "ythylC-1fj0",
       "video_url": "https://www.youtube.com/watch?v=ythylC-1fj0",
-      "waiting_count": 5
+      "waiting_count": 6
     },
     "z3pq4kLE5Sw": {
       "alert_status": "none",
