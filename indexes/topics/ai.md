@@ -1,5 +1,6 @@
 # 主题：AI
 
+- 2026-12-28 [2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-28-tCPh30kLqTk.md)
 - 2026-12-25 [What Wall Street Gets Wrong About 2027 | Liz Ann Sonders](../../knowledge/wtfinance-podcast/2026/2026-12-25-9VJE_knhHgE.md)
 - 2026-12-23 [2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-23-vuKev1H6jSA.md)
 - 2026-12-22 [2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】](../../knowledge/yutinghao-finance/2026/2026-12-22-zU3G5qpZE2k.md)
